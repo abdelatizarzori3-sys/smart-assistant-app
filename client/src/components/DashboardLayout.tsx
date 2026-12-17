@@ -67,7 +67,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
   }, [sidebarWidth]);
   if (loading && !previewMode) return <DashboardLayoutSkeleton />;
   return (
-    <SidebarProvider style={{ "--sidebar-width": `${sidebarWidth}px` } as CSSProperties}>
+    <SidebarProvider className="orbital-workspace" style={{ "--sidebar-width": `${sidebarWidth}px` } as CSSProperties}>
       <DashboardLayoutContent setSidebarWidth={setSidebarWidth}>{children}</DashboardLayoutContent>
     </SidebarProvider>
   );
