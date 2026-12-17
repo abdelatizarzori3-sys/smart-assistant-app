@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: read
+  security-events: write
 
 jobs:
   dependency-audit:
@@ -25,7 +26,6 @@ jobs:
           cache-dependency-path: pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
       - name: تدقيق pnpm
-        continue-on-error: true
         run: pnpm audit --audit-level high
 
   codeql:
