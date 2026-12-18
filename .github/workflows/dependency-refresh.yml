@@ -53,4 +53,4 @@ jobs:
             echo "No dependency manifest or lockfile changes were produced."
           fi
       - name: Verify remaining advisories
-        run: pnpm audit --audit-level high
+        run: pnpm audit --audit-level low
