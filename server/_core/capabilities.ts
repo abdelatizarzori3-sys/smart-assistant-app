@@ -10,6 +10,7 @@ export type Capability = {
 
 export const CAPABILITIES: Capability[] = [
   { id: "writing", title: "الكتابة والتحرير", description: "إنشاء وتحسين النصوص والمحتوى.", mode: "llm" },
+  { id: "website-writing", title: "الكتابة للمواقع", description: "إعداد محتوى صفحات المواقع ووصف المنتجات والمقالات ونصوص النماذج بصيغة جاهزة للمراجعة والنشر. النشر المباشر يتطلب ربط الموقع وصلاحية موثوقة.", mode: "llm" },
   { id: "email", title: "الرسائل الاحترافية", description: "إنشاء رسائل وبريد جاهز للإرسال.", mode: "llm" },
   { id: "summary", title: "التلخيص", description: "تلخيص الملفات والمحادثات واستخراج المهام.", mode: "llm" },
   { id: "translation", title: "الترجمة", description: "ترجمة النصوص مع الحفاظ على السياق.", mode: "llm" },
