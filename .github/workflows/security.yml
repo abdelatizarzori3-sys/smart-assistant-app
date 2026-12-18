@@ -26,7 +26,7 @@ jobs:
           cache-dependency-path: pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
       - name: تدقيق pnpm
-        run: pnpm audit --audit-level high
+        run: pnpm audit --audit-level low
 
   codeql:
     name: CodeQL
